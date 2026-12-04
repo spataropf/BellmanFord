@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="BellmanFord.App/BellmanFord.App.csproj" />
+  <Project Path="BellmanFord.Tests/BellmanFord.Tests.csproj" />
+</Solution>

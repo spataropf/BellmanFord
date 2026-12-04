@@ -1,0 +1,1 @@
+# Graphe volontairement vide pour tester la validation.

@@ -1,0 +1,7 @@
+# Exemple fourni dans l'énoncé. Le cycle B -> C -> D -> B vaut 1 (pas négatif).
+A B 4
+A C 2
+B C -3
+B D 2
+C D 3
+D B 1

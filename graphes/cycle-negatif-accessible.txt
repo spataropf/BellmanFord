@@ -1,0 +1,5 @@
+# Cycle B -> C -> B de poids -3, accessible depuis A.
+A B 2
+B C -5
+C B 2
+C D 1

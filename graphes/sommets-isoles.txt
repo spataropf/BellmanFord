@@ -1,0 +1,4 @@
+# Extension : VERTEX déclare un sommet sans arête.
+VERTEX A
+VERTEX Z
+A B 2.5
